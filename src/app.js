@@ -7,6 +7,7 @@ const PRODUCTS = [
   { id: 2, name: "USB-C Cable", price: 299 },
   { id: 3, name: "Laptop Stand", price: 1499 },
   { id: 4, name: "Mechanical Keyboard", price: 2499 },
+  { id: 5, name: "Phone Stand", price: 599 },
 ];
 
 function greet(name) {
